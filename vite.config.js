@@ -7,5 +7,5 @@ import react from '@vitejs/plugin-react'
 // this back to '/'.
 export default defineConfig({
   plugins: [react()],
-  base: '/hosp/',
+  base: '/hosp-react/',
 })
