@@ -84,3 +84,4 @@ src/
 - RLS policies are unchanged — same `patients`, `user_roles`, `appointments`,
   `doctors`, `hospitals` tables and policies you already created.
 # hosp-react
+# hosp-react
