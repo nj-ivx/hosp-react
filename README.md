@@ -83,3 +83,4 @@ src/
   needed on signup, same as the vanilla version's final fix.
 - RLS policies are unchanged — same `patients`, `user_roles`, `appointments`,
   `doctors`, `hospitals` tables and policies you already created.
+# hosp-react
